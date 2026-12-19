@@ -54,6 +54,7 @@ A curated collection of AIUI-related resources focused on the Rokid AIUI ecosyst
 ### Open-Source Projects
 
 - [AIUI Sports Agents](https://github.com/EasonZhu1997/AIUI-Sports-Agents) - Run, Bike and Rower AIUI source monorepo. By [@EasonZhu1997](https://github.com/EasonZhu1997)
+- [AIUI Mono3D](https://github.com/EasonZhu1997/AIUI-Mono3D) - 3D engine for Rokid AIUI monochrome glasses, with native Canvas and MoonBit/WebAssembly rasterization, performance tests, and recording comparisons. By [@EasonZhu1997](https://github.com/EasonZhu1997)
 - [prism-aiui](https://github.com/prism-rokid/prism-aiui) - Rokid Glasses AIUI panel for Prism to view and control remote AI coding agent sessions hands-free. By [@Eis4TY](https://github.com/Eis4TY)
 - [rokid-muse-aiui](https://github.com/Eis4TY/rokid-muse-aiui) - Connects Meta Muse to Rokid glasses through Muse Gadgets and the Rokid AIUI framework. By [@Eis4TY](https://github.com/Eis4TY)
 - [photodelaiuiagent](https://github.com/osagem/photodelaiuiagent) - Rokid Glasses AIUI agent to browse, play and delete system album media using voice and temple gestures through a local DCIM bridge. By [@osagem](https://github.com/osagem)
