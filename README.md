@@ -55,6 +55,7 @@ A curated collection of AIUI-related resources focused on the Rokid AIUI ecosyst
 
 - [AIUI Sports Agents](https://github.com/EasonZhu1997/AIUI-Sports-Agents) - Run, Bike and Rower AIUI source monorepo. By [@EasonZhu1997](https://github.com/EasonZhu1997)
 - [AIUI Mono3D](https://github.com/EasonZhu1997/AIUI-Mono3D) - 3D engine for Rokid AIUI monochrome glasses, with native Canvas and MoonBit/WebAssembly rasterization, performance tests, and recording comparisons. By [@EasonZhu1997](https://github.com/EasonZhu1997)
+- [AIUI Chuzhao3D](https://github.com/1977744311/aiui-chuzhao3d) - Lightweight 3D engine for stylized graphics on Rokid AIUI, with ellipsoid modeling, per-pixel occlusion, and joint animation on Canvas 2D. By [@1977744311](https://github.com/1977744311)
 - [prism-aiui](https://github.com/prism-rokid/prism-aiui) - Rokid Glasses AIUI panel for Prism to view and control remote AI coding agent sessions hands-free. By [@Eis4TY](https://github.com/Eis4TY)
 - [rokid-muse-aiui](https://github.com/Eis4TY/rokid-muse-aiui) - Connects Meta Muse to Rokid glasses through Muse Gadgets and the Rokid AIUI framework. By [@Eis4TY](https://github.com/Eis4TY)
 - [photodelaiuiagent](https://github.com/osagem/photodelaiuiagent) - Rokid Glasses AIUI agent to browse, play and delete system album media using voice and temple gestures through a local DCIM bridge. By [@osagem](https://github.com/osagem)
@@ -81,6 +82,7 @@ A curated collection of AIUI-related resources focused on the Rokid AIUI ecosyst
 - [AIUI Immersive 3DoF](https://github.com/EazyLee30/aiui-immersive-3dof) - Agent skill for building world-anchored scenes on Rokid AIUI, with a starter project for head tracking, temple gestures, and CJK pixel text. By [@EazyLee30](https://github.com/EazyLee30)
 - [Rokid EverMind Skills](https://github.com/EasonZhu1997/Rokid-EverMind-Skills) - JavaScript SDK for integrating EverOS long-term memory into AIUI apps, plus a Rokid SDK skill for EverMe integration and illustrated guides in Chinese, English, and Japanese. By [@EasonZhu1997](https://github.com/EasonZhu1997)
 - [InkLab](https://github.com/1977744311/inklab) - Local AIUI debugging and testing workbench with hot reload, side-by-side engine comparison, capability simulation, and scripted screenshot regression tests. By [@1977744311](https://github.com/1977744311)
+- [AIUI Canvas Boost](https://github.com/1977744311/aiui-canvas-boost) - Standalone Canvas 2D library for Rokid AIUI with frame scheduling, optional double buffering, and priority redraws after user input. By [@1977744311](https://github.com/1977744311)
 
 ## Contributing
 
