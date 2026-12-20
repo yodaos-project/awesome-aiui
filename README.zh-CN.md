@@ -55,6 +55,7 @@
 
 - [AIUI Sports Agents](https://github.com/EasonZhu1997/AIUI-Sports-Agents) - 跑步、单车、划船机 AIUI 源码单仓库 [@EasonZhu1997](https://github.com/EasonZhu1997)
 - [AIUI Mono3D](https://github.com/EasonZhu1997/AIUI-Mono3D) - 面向 Rokid AIUI 单色眼镜的 3D 引擎，使用原生 Canvas 与 MoonBit/WebAssembly 光栅化，并包含性能测试和录屏对照 [@EasonZhu1997](https://github.com/EasonZhu1997)
+- [AIUI Chuzhao3D](https://github.com/1977744311/aiui-chuzhao3d) - 面向 Rokid AIUI 的轻量级 3D 渲染引擎，用椭球构建风格化模型，在 Canvas 2D 上实现逐像素遮挡和关节动画 [@1977744311](https://github.com/1977744311)
 - [prism-aiui](https://github.com/prism-rokid/prism-aiui) - Prism 的 Rokid Glasses AIUI 面板，可免手查看和控制远程 AI 编程智能体会话 [@Eis4TY](https://github.com/Eis4TY)
 - [rokid-muse-aiui](https://github.com/Eis4TY/rokid-muse-aiui) - 通过 Muse Gadgets 和 Rokid AIUI 框架将 Meta Muse 连接到 Rokid 眼镜 [@Eis4TY](https://github.com/Eis4TY)
 - [photodelaiuiagent](https://github.com/osagem/photodelaiuiagent) - Rokid Glasses AIUI「照片删除」智能体，通过语音和镜腿手势浏览、播放及删除系统相册媒体，使用本机 DCIM 桥访问媒体 [@osagem](https://github.com/osagem)
@@ -81,6 +82,7 @@
 - [AIUI 沉浸式 3DoF](https://github.com/EazyLee30/aiui-immersive-3dof) - 用于在 Rokid AIUI 上构建空间锚定场景的开发 Skill，提供支持头部追踪、镜腿手势和中日韩像素文字的项目模板 [@EazyLee30](https://github.com/EazyLee30)
 - [Rokid EverMind Skills](https://github.com/EasonZhu1997/Rokid-EverMind-Skills) - 为 AIUI 应用接入 EverOS 长期记忆的 JavaScript SDK，并提供 Rokid SDK 应用接入 EverMe 的开发 Skill，附中英日三语图文指南 [@EasonZhu1997](https://github.com/EasonZhu1997)
 - [InkLab](https://github.com/1977744311/inklab) - AIUI 本地调试与测试工作台，支持热重载、多引擎版本并排对比、能力模拟和自动化截图回归测试 [@1977744311](https://github.com/1977744311)
+- [AIUI Canvas Boost](https://github.com/1977744311/aiui-canvas-boost) - 面向 Rokid AIUI 的通用 Canvas 2D 加速库，支持帧调度、可选双缓冲和用户交互后的优先重绘 [@1977744311](https://github.com/1977744311)
 
 ## 贡献
 
