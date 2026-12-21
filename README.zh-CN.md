@@ -18,6 +18,10 @@
 - [图形与渲染库](#图形与渲染库)
 - [示例与实验](#示例与实验)
 - [开源应用与智能体](#开源应用与智能体)
+  - [编程智能体管理](#编程智能体管理)
+  - [个人助手与实用工具](#个人助手与实用工具)
+  - [运动与户外](#运动与户外)
+  - [学习与游戏](#学习与游戏)
 - [实践文章](#实践文章)
 - [贡献](#贡献)
 
@@ -62,13 +66,24 @@
 
 ## 开源应用与智能体
 
+### 编程智能体管理
+
 - [prism-aiui](https://github.com/prism-rokid/prism-aiui) - Prism 的 Rokid Glasses AIUI 面板，无需动手即可查看和控制远程 AI 编程智能体会话 [@Eis4TY](https://github.com/Eis4TY)
 - [Claude Bridge Glasses](https://github.com/markossssssss/claude-bridge-glasses) - 已公开发布的 AIUI 智能体，可在 Rokid Glasses 上管理 Claude Code 智能体，需在电脑端单独运行 Hub [@markossssssss](https://github.com/markossssssss)
+
+### 个人助手与实用工具
+
 - [rokid-muse-aiui](https://github.com/Eis4TY/rokid-muse-aiui) - 通过 Muse Gadgets 和 Rokid AIUI 框架将 Meta Muse 连接到 Rokid 眼镜 [@Eis4TY](https://github.com/Eis4TY)
 - [photodelaiuiagent](https://github.com/osagem/photodelaiuiagent) - Rokid Glasses 上的「照片删除」智能体，通过本机 DCIM 桥访问系统相册，支持用语音和镜腿手势浏览、播放和删除媒体文件 [@osagem](https://github.com/osagem)
 - [Kavi](https://github.com/zrg-team/rokid-personal-assistant) - AIUI 语音日历助手，通过 Supabase 和 Composio 实现端到端 Google Calendar 集成 [@zrg-team](https://github.com/zrg-team)
+
+### 运动与户外
+
 - [AIUI Sports Agents](https://github.com/EasonZhu1997/AIUI-Sports-Agents) - 跑步、单车和划船机三个 AIUI 应用共用的源码仓库 [@EasonZhu1997](https://github.com/EasonZhu1997)
 - [SkyMate](https://github.com/catcatcat23/my-aiui-chat-agent) - 面向 Rokid AI Glasses 的观星智能体 [@catcatcat23](https://github.com/catcatcat23)
+
+### 学习与游戏
+
 - [Cube Coach（魔方教练）](https://github.com/guiguihui/Rokid_Cube_Copilot) - AIUI 魔方教练，支持摄像头判色、本地求解与语音分步引导 [@guiguihui](https://github.com/guiguihui)
 - [历史穿越者](https://github.com/ymanMax/history-timewalker) - 通过时空穿越体验历史知识闯关和问答，还可在时光倒流模式下重做错题 [@ymanMax](https://github.com/ymanMax)
 - [AIUI 头控弹珠机](https://github.com/andaoking/aiui-pinball) - 为 Rokid AIUI 设备设计的单场景体感弹珠游戏 [@andaoking](https://github.com/andaoking)

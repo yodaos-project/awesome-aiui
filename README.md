@@ -18,6 +18,10 @@ A collection of official and community resources for building apps with Rokid AI
 - [Graphics and Rendering Libraries](#graphics-and-rendering-libraries)
 - [Samples and Experiments](#samples-and-experiments)
 - [Open-Source Apps and Agents](#open-source-apps-and-agents)
+  - [Coding Agent Management](#coding-agent-management)
+  - [Personal Assistants and Utilities](#personal-assistants-and-utilities)
+  - [Sports and Outdoors](#sports-and-outdoors)
+  - [Learning and Games](#learning-and-games)
 - [Articles](#articles)
 - [Contributing](#contributing)
 
@@ -62,13 +66,24 @@ A collection of official and community resources for building apps with Rokid AI
 
 ## Open-Source Apps and Agents
 
+### Coding Agent Management
+
 - [prism-aiui](https://github.com/prism-rokid/prism-aiui) - AIUI panel for Prism that lets you view and control remote AI coding agent sessions hands-free on Rokid Glasses. By [@Eis4TY](https://github.com/Eis4TY)
 - [Claude Bridge Glasses](https://github.com/markossssssss/claude-bridge-glasses) - Published AIUI agent build for managing Claude Code agents from Rokid Glasses. Requires a separate hub on a computer. By [@markossssssss](https://github.com/markossssssss)
+
+### Personal Assistants and Utilities
+
 - [rokid-muse-aiui](https://github.com/Eis4TY/rokid-muse-aiui) - Connects Meta Muse to Rokid glasses through Muse Gadgets and the Rokid AIUI framework. By [@Eis4TY](https://github.com/Eis4TY)
 - [photodelaiuiagent](https://github.com/osagem/photodelaiuiagent) - AIUI agent for browsing, playing, and deleting media in the system album on Rokid Glasses. Uses voice and temple gestures for control and a local DCIM bridge for media access. By [@osagem](https://github.com/osagem)
 - [Kavi](https://github.com/zrg-team/rokid-personal-assistant) - AIUI voice calendar assistant with end-to-end Google Calendar integration via Supabase and Composio. By [@zrg-team](https://github.com/zrg-team)
+
+### Sports and Outdoors
+
 - [AIUI Sports Agents](https://github.com/EasonZhu1997/AIUI-Sports-Agents) - Monorepo with the AIUI source code for Run, Bike, and Rower. By [@EasonZhu1997](https://github.com/EasonZhu1997)
 - [SkyMate](https://github.com/catcatcat23/my-aiui-chat-agent) - A stargazing agent for Rokid AI Glasses. By [@catcatcat23](https://github.com/catcatcat23)
+
+### Learning and Games
+
 - [Cube Coach](https://github.com/guiguihui/Rokid_Cube_Copilot) - AIUI Rubik's Cube coach with camera color recognition, local solving, and voice-guided steps. By [@guiguihui](https://github.com/guiguihui)
 - [History Timewalker](https://github.com/ymanMax/history-timewalker) - Explore history through time travel, quizzes, and Q&A. Rewind to retry questions you missed. By [@ymanMax](https://github.com/ymanMax)
 - [AIUI Head-Controlled Pinball](https://github.com/andaoking/aiui-pinball) - A single-scene motion-controlled pinball game designed for Rokid AIUI devices. By [@andaoking](https://github.com/andaoking)
